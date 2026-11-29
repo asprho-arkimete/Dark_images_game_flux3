@@ -1,37 +1,71 @@
-Dark_images_game_flux3, un gioco dark horror dove lo scopo è massacrare le vittime, crea sfondi e metti i personaggi che preferisci nelle location horror, ci sono gia di base 3 locations: 
-(portico per impiccata, letto antico per il Bondage, e vasca da bagno per il soffocamento); seleziona le armi nella riquattro  in basso a destra e infliggi le ferite, fliccando sui personaggi con le armi.
-flux 3 poi rendera le ferite realistiche, in alternativa c'è anche il supporto a flux 2 con molte lora; in oltre ci sono due link ad A2e per Image to video e Video to video, per animare le imagini crealizzate;
-in oltre c'è anche una sezione di edit manuale (scala,riempimento, timbro clone) per espandere la quandita di sangue e ferite.
-Sam 3 si occupera di selezionale le zone del immagine tramite un prompt a vostra scelta e farle modificare indipendentemente dal immagine.
-Alcune volte, il gioco per proseguire vi chiedera di premere una lettera insieme al click.
-funzioni extra:
-estrai fotogrammi da video,
-Daz 3d crea manichini /modelli 3d per gestire le posa dei personaggi nel image.
+# Dark_images_game_flux3
 
-istalla Anaconda: https://www.anaconda.com/download
-ISTALLA python 3.10: https://www.python.org/downloads/release/python-3100/
-istalla: cursor: https://cursor.com/download
-Apri Anaconda e:
-{ 
-Copia il progetto: git clone: https://github.com/asprho-arkimete/Dark_images_game_flux3.git
-crea amb venv: python -m venv vdark
-attiva amb: cd vdark//scripts//activate
-istalla cuda: pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu132
-istalla requisiti: pip install -r requirements.txt
-}
+Gioco dark horror in cui lo scopo è massacrare le vittime. Crea sfondi e inserisci i personaggi che preferisci nelle location horror.
 
-scarica: https://huggingface.co/Asprho/megalora/tree/main
-Metti i lora flux 2 nella cartella: loraflux2
+> **Avviso:** il progetto contiene contenuti violenti ed espliciti, ed è destinato esclusivamente a un pubblico adulto (18+). Usalo solo con personaggi di fantasia.
 
-scarica altri lora flux 2 e flux 3 da civitai: https://civitai.red/
+## Come si gioca
 
-metti i lora di flux 3 nella cartella: loraflux3
+- Sono già incluse 3 location di base: il portico per l'impiccagione, il letto antico per il bondage e la vasca da bagno per il soffocamento.
+- Seleziona le armi nel riquadro in basso a destra e infliggi le ferite cliccando sui personaggi con le armi.
+- **FLUX 3** rende poi le ferite realistiche. In alternativa è supportato anche **FLUX 2**, con molte LoRA.
+- Sono presenti due link ad **A2e** per Image to Video e Video to Video, per animare le immagini create.
+- Una sezione di editing manuale (scala, riempimento, timbro clone) permette di aumentare la quantità di sangue e di ferite.
+- **SAM 3** seleziona le zone dell'immagine tramite un prompt a tua scelta, così puoi modificarle indipendentemente dal resto dell'immagine.
+- In alcuni momenti il gioco ti chiederà di premere una lettera insieme al click per proseguire.
 
-crea cartella: output
+### Funzioni extra
 
-avvia gioco: python dark_images.py
-altri script: wan{wan2.py, v2v.py}
-only flux 3: {python flux3.py}
-converti lora: {python.py}
+- Estrazione dei fotogrammi da un video.
+- **Daz 3D**: crea manichini e modelli 3D per gestire le pose dei personaggi nell'immagine.
+
+## Installazione
+
+1. Installa Anaconda: <https://www.anaconda.com/download>
+2. Installa Python 3.10: <https://www.python.org/downloads/release/python-3100/>
+3. Installa Cursor: <https://cursor.com/download>
+4. Apri Anaconda ed esegui i comandi seguenti:
+
+```bash
+# Clona il progetto
+git clone https://github.com/asprho-arkimete/Dark_images_game_flux3.git
+cd Dark_images_game_flux3
+
+# Crea l'ambiente virtuale
+python -m venv vdark
+
+# Attiva l'ambiente (Windows)
+vdark\Scripts\activate
+
+# Installa PyTorch con CUDA
+pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu132
+
+# Installa i requisiti
+pip install -r requirements.txt
+```
+
+## Download dei modelli
+
+1. Scarica le LoRA da <https://huggingface.co/Asprho/megalora/tree/main> e metti le LoRA di FLUX 2 nella cartella `loraflux2`.
+2. Scarica altre LoRA per FLUX 2 e FLUX 3 da CivitAI: <https://civitai.red/>
+3. Metti le LoRA di FLUX 3 nella cartella `loraflux3`.
+4. Crea la cartella `output`.
+
+## Avvio
+
+Avvia il gioco:
+
+```bash
+python dark_images.py
+```
+
+Altri script:
+
+| Script | Funzione |
+| --- | --- |
+| `wan2.py` | Image to Video (Wan) |
+| `v2v.py` | Video to Video (Wan) |
+| `flux3.py` | Solo generazione con FLUX 3 |
+| `<python prova.py` | Conversione delle LoRA |
 
 
