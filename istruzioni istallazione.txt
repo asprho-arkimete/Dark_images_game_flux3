@@ -1,0 +1,13 @@
+istalla Anaconda: https://www.anaconda.com/download
+ISTALLA python 3.10: https://www.python.org/downloads/release/python-3100/
+istalla: cursor: https://cursor.com/download
+Apri Anaconda e:
+{ 
+Copia il progetto: git clone: https://github.com/asprho-arkimete/Dark_images_game_flux3.git
+crea amb venv: python -m venv vdark
+attiva amb: cd vdark//scripts//activate
+
+istalla cuda: pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu132
+
+
+}
