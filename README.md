@@ -8,4 +8,30 @@ funzioni extra:
 estrai fotogrammi da video,
 Daz 3d crea manichini /modelli 3d per gestire le posa dei personaggi nel image.
 
+istalla Anaconda: https://www.anaconda.com/download
+ISTALLA python 3.10: https://www.python.org/downloads/release/python-3100/
+istalla: cursor: https://cursor.com/download
+Apri Anaconda e:
+{ 
+Copia il progetto: git clone: https://github.com/asprho-arkimete/Dark_images_game_flux3.git
+crea amb venv: python -m venv vdark
+attiva amb: cd vdark//scripts//activate
+istalla cuda: pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu132
+istalla requisiti: pip install -r requirements.txt
+}
+
+scarica: https://huggingface.co/Asprho/megalora/tree/main
+Metti i lora flux 2 nella cartella: loraflux2
+
+scarica altri lora flux 2 e flux 3 da civitai: https://civitai.red/
+
+metti i lora di flux 3 nella cartella: loraflux3
+
+crea cartella: output
+
+avvia gioco: python dark_images.py
+altri script: wan{wan2.py, v2v.py}
+only flux 3: {python flux3.py}
+converti lora: {python.py}
+
 
